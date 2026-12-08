@@ -85,6 +85,7 @@ export interface TranslationSchema {
   };
   footer: {
     tagline: string;
+    creditLabel: string;
   };
   telegramPrefill: (bagName?: string) => string;
 }
@@ -188,6 +189,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Handmade Beaded Bags',
+      creditLabel: 'Website by',
     },
     telegramPrefill: (bagName) =>
       bagName
@@ -293,6 +295,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Сумки ручної роботи',
+      creditLabel: 'Розробка сайту —',
     },
     telegramPrefill: (bagName) =>
       bagName
@@ -398,6 +401,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Bolsos hechos a mano',
+      creditLabel: 'Sitio web por',
     },
     telegramPrefill: (bagName) =>
       bagName
@@ -503,6 +507,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Sacs faits main',
+      creditLabel: 'Site réalisé par',
     },
     telegramPrefill: (bagName) =>
       bagName
