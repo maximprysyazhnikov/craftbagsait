@@ -129,45 +129,23 @@ export default function App() {
       </header>
 
       <main className="flex-1">
-        {/* Section 1: Storefront Full-Bleed Background Video Hero */}
-        <section className="relative min-h-[580px] sm:min-h-[680px] flex items-center overflow-hidden bg-[#11100E] text-[#FAF9F6]">
-          <video
-            ref={heroVideoRef}
-            src={BRAND_INFO.heroBackgroundVideoSrc}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            aria-hidden="true"
-            className="absolute inset-0 h-full w-full object-scale-down object-center"
-          />
-
-          {/* Measured Dual-Axis Scrim for WCAG AA Legibility */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-[#11100E]/90 via-[#11100E]/60 to-[#11100E]/25"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-[#11100E]/85 via-transparent to-[#11100E]/45"
-          />
-
-          <div className="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 py-16 sm:py-24">
-            <div className="max-w-2xl">
+        {/* Text and film have separate space so the source stays sharp and uncropped. */}
+        <section className="bg-[#11100E] text-[#FAF9F6]">
+          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-9 px-5 py-10 sm:gap-12 sm:px-8 sm:py-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12 lg:px-12 lg:py-20">
+            <div className="min-w-0 max-w-xl">
               <p className="text-xs sm:text-sm text-[#D6CFC3] tracking-wide">
                 {t.hero.kicker}
               </p>
 
-              <h1 className="mt-4 font-display text-[clamp(2.5rem,4.8vw,4.35rem)] font-normal leading-[1.06] tracking-[-0.01em] text-[#FAF9F6] text-balance">
+              <h1 className="mt-4 font-display text-[clamp(2.5rem,4.2vw,4rem)] font-normal leading-[1.06] tracking-[-0.01em] text-[#FAF9F6] text-balance">
                 {t.hero.title}
               </h1>
 
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#E3DDD2]">
+              <p className="mt-5 max-w-lg text-sm sm:text-base leading-relaxed text-[#CFC8BC]">
                 {t.hero.subtitle}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-7 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
                 <a
                   href="#collection"
                   className="inline-flex items-center justify-center bg-[#FAF9F6] text-[#141413] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#E8E2D7] transition-colors duration-150 whitespace-nowrap shrink-0"
@@ -179,7 +157,7 @@ export default function App() {
                   href={getTelegramOrderUrl(language)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border border-white/35 bg-black/25 backdrop-blur-[2px] px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-black/45 transition-colors duration-150 whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   <span>{t.hero.ctaTelegram}</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" />
@@ -187,7 +165,7 @@ export default function App() {
               </div>
 
               {/* Quiet Contact Strip */}
-              <div className="mt-12 pt-6 border-t border-white/20 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-lg">
+              <div className="mt-8 pt-5 border-t border-white/15 grid grid-cols-1 min-[390px]:grid-cols-2 gap-4 max-w-lg">
                 <div>
                   <p className="text-xs text-[#CFC8BC]">{t.hero.telegramLabel}</p>
                   <a
@@ -214,10 +192,24 @@ export default function App() {
                 </div>
               </div>
             </div>
-          </div>
-
-          {/* Background Video Controls */}
-          <div className="absolute bottom-5 right-5 sm:bottom-8 sm:right-8 z-20 flex items-center gap-2">
+            <div className="relative isolate w-full min-w-0 max-w-[864px] justify-self-center overflow-hidden border border-white/15 bg-[#1C1B18] shadow-2xl">
+              <video
+                ref={heroVideoRef}
+                src={BRAND_INFO.heroBackgroundVideoSrc}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                width={864}
+                height={480}
+                aria-label={t.video.videoAria}
+                className="block aspect-[9/5] h-auto w-full object-contain"
+                onPlay={() => setHeroVideoPlaying(true)}
+                onPause={() => setHeroVideoPlaying(false)}
+              />
+              <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/60 to-transparent" />
+          <div className="absolute bottom-3 right-3 z-10 flex items-center gap-2 sm:bottom-4 sm:right-4">
             <button
               type="button"
               onClick={toggleHeroPlay}
@@ -235,6 +227,8 @@ export default function App() {
             >
               {heroVideoMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
             </button>
+          </div>
+            </div>
           </div>
         </section>
 
