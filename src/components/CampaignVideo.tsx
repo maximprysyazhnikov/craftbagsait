@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from 'lucide-react';
 import { BRAND_INFO, getTelegramOrderUrl } from '../data/bags';
 import { Language, TranslationSchema } from '../i18n/translations';
+import { SectionArrow } from './SectionArrow';
 
 interface CampaignVideoProps {
   language: Language;
@@ -164,6 +165,7 @@ export const CampaignVideo: React.FC<CampaignVideoProps> = ({ language, t }) => 
             </div>
           </div>
         </div>
+        <SectionArrow href="#craft" label={t.nav.craft} dark />
       </div>
     </section>
   );

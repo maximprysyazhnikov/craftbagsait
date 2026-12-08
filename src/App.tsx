@@ -12,6 +12,7 @@ import { BagCard } from './components/BagCard';
 import { BagModal } from './components/BagModal';
 import { CampaignVideo } from './components/CampaignVideo';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
+import { SectionArrow } from './components/SectionArrow';
 
 export default function App() {
   // Base language is English ('en'), followed by Ukrainian ('uk'), and ES/FR in the burger menu
@@ -130,8 +131,8 @@ export default function App() {
 
       <main className="flex-1">
         {/* Text and film have separate space so the source stays sharp and uncropped. */}
-        <section className="bg-[#11100E] text-[#FAF9F6]">
-          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-9 px-5 py-10 sm:gap-12 sm:px-8 sm:py-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12 lg:px-12 lg:py-20">
+        <section id="top" className="bg-[#11100E] text-[#FAF9F6] pb-7 sm:pb-9">
+          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-9 px-5 pt-10 pb-2 sm:gap-12 sm:px-8 sm:pt-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12 lg:px-12 lg:pt-20">
             <div className="min-w-0 max-w-xl">
               <p className="text-xs sm:text-sm text-[#D6CFC3] tracking-wide">
                 {t.hero.kicker}
@@ -230,6 +231,7 @@ export default function App() {
           </div>
             </div>
           </div>
+          <SectionArrow href="#collection" label={t.nav.collection} dark />
         </section>
 
         {/* Section 2: Featured Collection Grid */}
@@ -287,6 +289,7 @@ export default function App() {
                 />
               ))}
             </div>
+            <SectionArrow href="#video" label={t.nav.video} />
           </div>
         </section>
 
@@ -319,9 +322,10 @@ export default function App() {
             </div>
 
             {/* Direct Contact / Order Block */}
+            <SectionArrow href="#contacts" label={t.nav.contacts} />
             <div
               id="contacts"
-              className="mt-16 bg-[#F3F1EC] border border-[#E6E1D6] p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8"
+              className="mt-8 bg-[#F3F1EC] border border-[#E6E1D6] p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8"
             >
               <div className="max-w-xl">
                 <p className="text-xs tracking-wide text-[#6E6961]">
@@ -357,6 +361,7 @@ export default function App() {
                 </a>
               </div>
             </div>
+            <SectionArrow href="#top" label={t.nav.backToTop} up />
           </div>
         </section>
       </main>

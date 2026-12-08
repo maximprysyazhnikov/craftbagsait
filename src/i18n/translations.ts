@@ -11,6 +11,7 @@ export interface TranslationSchema {
     ariaNav: string;
     languageMenuAria: string;
     moreLanguagesLabel: string;
+    backToTop: string;
   };
   hero: {
     kicker: string;
@@ -102,6 +103,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       ariaNav: 'Primary navigation',
       languageMenuAria: 'More languages and menu',
       moreLanguagesLabel: 'More languages',
+      backToTop: 'Back to top',
     },
     hero: {
       kicker: 'Handmade Beaded Bags · 2026 Collection',
@@ -208,6 +210,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       ariaNav: 'Основна навігація',
       languageMenuAria: 'Додаткові мови та меню',
       moreLanguagesLabel: 'Інші мови',
+      backToTop: 'Нагору',
     },
     hero: {
       kicker: 'Авторські сумки ручної роботи · Колекція 2026',
@@ -314,6 +317,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       ariaNav: 'Navegación principal',
       languageMenuAria: 'Más idiomas y menú',
       moreLanguagesLabel: 'Más idiomas',
+      backToTop: 'Volver arriba',
     },
     hero: {
       kicker: 'Bolsos artesanales de cuentas · Colección 2026',
@@ -420,6 +424,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       ariaNav: 'Navigation principale',
       languageMenuAria: 'Autres langues et menu',
       moreLanguagesLabel: 'Autres langues',
+      backToTop: 'Retour en haut',
     },
     hero: {
       kicker: 'Sacs perlés faits main · Collection 2026',

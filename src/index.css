@@ -10,6 +10,7 @@
     font-family: var(--font-sans);
     background-color: #FAF9F6;
     color: #141413;
+    scroll-padding-top: 80px;
   }
 
   h1, h2, h3, .font-display {
@@ -19,7 +20,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   html {
-    scroll-behavior: auto;
+    scroll-behavior: auto !important;
   }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
