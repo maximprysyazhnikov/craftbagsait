@@ -1,0 +1,6 @@
+{
+  "name": "PRYSIAZHNIKOVA — Сумки ручної роботи",
+  "description": "Авторські сумки ручного плетіння з перлин, кришталю та фактурних намистин. Замовлення через Telegram @katrin_pskv та Instagram @prysiazhnikova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
