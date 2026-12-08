@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from 'lucide-react';
+import { ArrowUpRight, Instagram, Send, Pause, Play, Volume2, VolumeX } from 'lucide-react';
 import {
   BAGS,
   BagCategory,
@@ -146,10 +146,10 @@ export default function App() {
                 {t.hero.subtitle}
               </p>
 
-              <div className="mt-7 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+              <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3">
                 <a
                   href="#collection"
-                  className="inline-flex items-center justify-center bg-[#FAF9F6] text-[#141413] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#E8E2D7] transition-colors duration-150 whitespace-nowrap shrink-0"
+                  className="sm:col-span-2 lg:col-span-1 xl:col-span-2 inline-flex items-center justify-center bg-[#FAF9F6] text-[#141413] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#E8E2D7] transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   {t.hero.ctaPrimary}
                 </a>
@@ -160,38 +160,20 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
+                  <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
                   <span>{t.hero.ctaTelegram}</span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0" />
+                </a>
+                <a
+                  href={BRAND_INFO.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150"
+                >
+                  <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
+                  <span>Instagram</span>
                 </a>
               </div>
 
-              {/* Quiet Contact Strip */}
-              <div className="mt-8 pt-5 border-t border-white/15 grid grid-cols-1 min-[390px]:grid-cols-2 gap-4 max-w-lg">
-                <div>
-                  <p className="text-xs text-[#CFC8BC]">{t.hero.telegramLabel}</p>
-                  <a
-                    href={BRAND_INFO.telegramUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-1 inline-flex items-center gap-1 text-sm font-medium text-[#FAF9F6] hover:underline underline-offset-4"
-                  >
-                    <span>{BRAND_INFO.telegramHandle}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
-                  </a>
-                </div>
-                <div>
-                  <p className="text-xs text-[#CFC8BC]">{t.hero.instagramLabel}</p>
-                  <a
-                    href={BRAND_INFO.instagramUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-1 inline-flex items-center gap-1 text-sm font-medium text-[#FAF9F6] hover:underline underline-offset-4"
-                  >
-                    <span>{BRAND_INFO.instagramHandle}</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
-                  </a>
-                </div>
-              </div>
             </div>
             <div className="relative isolate w-full min-w-0 max-w-[864px] justify-self-center overflow-hidden border border-white/15 bg-[#1C1B18] shadow-2xl">
               <video
@@ -346,8 +328,8 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-[#141413] text-[#FAF9F6] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#2E2C29] transition-colors whitespace-nowrap shrink-0"
                 >
-                  <span>{t.craft.ctaTelegram(BRAND_INFO.telegramHandle)}</span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0" />
+                  <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
+                  <span>{t.craft.ctaTelegram}</span>
                 </a>
 
                 <a
@@ -356,8 +338,8 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 bg-white text-[#141413] border border-[#CFC9BC] px-6 py-3.5 text-sm font-medium hover:border-[#141413] transition-colors whitespace-nowrap shrink-0"
                 >
-                  <span>{t.craft.ctaInstagram(BRAND_INFO.instagramHandle)}</span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0" />
+                  <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
+                  <span>{t.craft.ctaInstagram}</span>
                 </a>
               </div>
             </div>
@@ -368,8 +350,8 @@ export default function App() {
 
       {/* Quiet Editorial Footer */}
       <footer className="border-t border-[#E6E1D6] bg-[#FAF9F6] py-10">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="flex flex-col xl:flex-row xl:items-center gap-2 xl:gap-5">
             <span className="font-display text-xl font-medium tracking-[0.06em] text-[#141413]">
               {BRAND_INFO.name}
             </span>
@@ -378,24 +360,24 @@ export default function App() {
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-6 text-sm text-[#4A4741]">
+          <div className="flex flex-wrap items-center gap-3 text-sm text-[#4A4741]">
             <a
               href={BRAND_INFO.telegramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 hover:text-[#141413] transition-colors whitespace-nowrap"
+              className="inline-flex min-h-11 items-center justify-center gap-2 border border-[#DCD6CB] px-4 py-2 hover:border-[#141413] hover:text-[#141413] transition-colors whitespace-nowrap"
             >
-              <span>Telegram {BRAND_INFO.telegramHandle}</span>
-              <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+              <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
+              <span>Telegram</span>
             </a>
             <a
               href={BRAND_INFO.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 hover:text-[#141413] transition-colors whitespace-nowrap"
+              className="inline-flex min-h-11 items-center justify-center gap-2 border border-[#DCD6CB] px-4 py-2 hover:border-[#141413] hover:text-[#141413] transition-colors whitespace-nowrap"
             >
-              <span>Instagram {BRAND_INFO.instagramHandle}</span>
-              <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
+              <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
+              <span>Instagram</span>
             </a>
           </div>
         </div>

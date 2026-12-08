@@ -81,8 +81,8 @@ export interface TranslationSchema {
     contactKicker: string;
     contactTitle: string;
     contactBody: string;
-    ctaTelegram: (handle: string) => string;
-    ctaInstagram: (handle: string) => string;
+    ctaTelegram: string;
+    ctaInstagram: string;
   };
   footer: {
     tagline: string;
@@ -186,8 +186,8 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       contactTitle: 'Ready to choose or commission your custom shade?',
       contactBody:
         'Message us directly on Telegram or explore our latest pieces and styling inspiration on the PRYSIAZHNIKOVA Instagram.',
-      ctaTelegram: (handle) => `Order on Telegram (${handle})`,
-      ctaInstagram: (handle) => `Instagram (${handle})`,
+      ctaTelegram: 'Order on Telegram',
+      ctaInstagram: 'Instagram',
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Handmade Beaded Bags',
@@ -293,8 +293,8 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       contactTitle: 'Готові обрати або замовити свій особливий колір?',
       contactBody:
         'Напишіть нам напряму в Telegram або перегляньте нові роботи та примірки в Instagram бренду PRYSIAZHNIKOVA.',
-      ctaTelegram: (handle) => `Замовити в Telegram (${handle})`,
-      ctaInstagram: (handle) => `Instagram (${handle})`,
+      ctaTelegram: 'Замовити в Telegram',
+      ctaInstagram: 'Instagram',
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Сумки ручної роботи',
@@ -400,8 +400,8 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       contactTitle: '¿Lista para elegir o encargar tu color especial?',
       contactBody:
         'Escríbenos directamente por Telegram o descubre nuestras creaciones más recientes en el Instagram de PRYSIAZHNIKOVA.',
-      ctaTelegram: (handle) => `Pedir en Telegram (${handle})`,
-      ctaInstagram: (handle) => `Instagram (${handle})`,
+      ctaTelegram: 'Pedir en Telegram',
+      ctaInstagram: 'Instagram',
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Bolsos hechos a mano',
@@ -507,8 +507,8 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       contactTitle: 'Prête à choisir ou commander votre teinte sur mesure ?',
       contactBody:
         'Écrivez-nous directement sur Telegram ou découvrez nos dernières créations et essayages sur l’Instagram PRYSIAZHNIKOVA.',
-      ctaTelegram: (handle) => `Commander sur Telegram (${handle})`,
-      ctaInstagram: (handle) => `Instagram (${handle})`,
+      ctaTelegram: 'Commander sur Telegram',
+      ctaInstagram: 'Instagram',
     },
     footer: {
       tagline: '© 2026 PRYSIAZHNIKOVA · Sacs faits main',
