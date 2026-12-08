@@ -140,7 +140,7 @@ export default function App() {
             playsInline
             preload="auto"
             aria-hidden="true"
-            className="absolute inset-0 h-full w-full object-cover object-center"
+            className="absolute inset-0 h-full w-full object-scale-down object-center"
           />
 
           {/* Measured Dual-Axis Scrim for WCAG AA Legibility */}

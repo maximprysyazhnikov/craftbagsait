@@ -99,9 +99,9 @@ export const CampaignVideo: React.FC<CampaignVideoProps> = ({ language, t }) => 
             </div>
           </div>
 
-          {/* Right: 16:9 Cinema Video Frame */}
+          {/* Preserve the source aspect ratio and avoid upscaling the video. */}
           <div className="lg:col-span-7">
-            <div className="relative aspect-video w-full overflow-hidden bg-[#0D0D0C] border border-[#2C2A26]">
+            <div className="relative aspect-[9/5] w-full max-w-[864px] mx-auto overflow-hidden bg-[#0D0D0C] border border-[#2C2A26]">
               <video
                 ref={videoRef}
                 src={BRAND_INFO.videoSrc}
@@ -110,7 +110,9 @@ export const CampaignVideo: React.FC<CampaignVideoProps> = ({ language, t }) => 
                 loop
                 playsInline
                 preload="metadata"
-                className="h-full w-full object-cover"
+                width={864}
+                height={480}
+                className="h-full w-full object-scale-down"
                 aria-label={t.video.videoAria}
               />
 
