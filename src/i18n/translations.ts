@@ -152,7 +152,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       title: 'Light dancing across every faceted bead',
       description:
         'In motion, textured hand-weaving reveals depth of color and crisp architectural form. Every bag holds its silhouette effortlessly, elevating both daytime resort looks and evening attire.',
-      ctaOrder: 'Order featured design',
+      ctaOrder: 'Order a design from the film',
       ctaInstagram: 'Watch more on Instagram',
       featuredBagName: 'Riviera Navy & Gold',
       videoAria: 'PRYSIAZHNIKOVA handmade beaded bags campaign video',
@@ -160,7 +160,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       playAria: 'Play video',
       muteAria: 'Mute video',
       unmuteAria: 'Unmute video',
-      caption: 'Riviera Navy & Gold · 2026',
+      caption: 'Collection in motion · 2026',
     },
     craft: {
       kicker: 'Craftsmanship · Bespoke Approach',
@@ -257,7 +257,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       title: 'Гра світла в кожній грані намистин',
       description:
         'У русі фактурне плетіння розкриває глибину кольору та архітектуру силуету. Кожна сумка тримає форму, підкреслює лінію рухів і доповнює як денний круїзний образ, так і вечірній вихід.',
-      ctaOrder: 'Замовити модель із відео',
+      ctaOrder: 'Замовити сумку з відео',
       ctaInstagram: 'Дивитись більше в Instagram',
       featuredBagName: 'Riviera Navy & Gold',
       videoAria: 'Відео кампейну сумок ручної роботи PRYSIAZHNIKOVA',
@@ -265,7 +265,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       playAria: 'Відтворити відео',
       muteAria: 'Вимкнути звук',
       unmuteAria: 'Увімкнути звук',
-      caption: 'Riviera Navy & Gold · 2026',
+      caption: 'Колекція в русі · 2026',
     },
     craft: {
       kicker: 'Процес створення · Індивідуальний підхід',
@@ -370,7 +370,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       playAria: 'Reproducir vídeo',
       muteAria: 'Silenciar vídeo',
       unmuteAria: 'Activar sonido',
-      caption: 'Riviera Navy & Gold · 2026',
+      caption: 'Colección en movimiento · 2026',
     },
     craft: {
       kicker: 'Artesanía · Enfoque a medida',
@@ -475,7 +475,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
       playAria: 'Lire la vidéo',
       muteAria: 'Couper le son',
       unmuteAria: 'Activer le son',
-      caption: 'Riviera Navy & Gold · 2026',
+      caption: 'Collection en mouvement · 2026',
     },
     craft: {
       kicker: 'Savoir-faire · Sur-mesure',

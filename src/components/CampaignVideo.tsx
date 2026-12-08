@@ -78,7 +78,7 @@ export const CampaignVideo: React.FC<CampaignVideoProps> = ({ language, t }) => 
 
             <div className="mt-8 pt-6 border-t border-[#2E2C28] flex flex-wrap items-center gap-4">
               <a
-                href={getTelegramOrderUrl(language, t.video.featuredBagName)}
+                href={getTelegramOrderUrl(language)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#FAF9F6] text-[#141413] px-5 py-3 text-sm font-medium hover:bg-[#E8E2D7] transition-colors whitespace-nowrap shrink-0"
@@ -101,20 +101,23 @@ export const CampaignVideo: React.FC<CampaignVideoProps> = ({ language, t }) => 
 
           {/* Preserve the source aspect ratio and avoid upscaling the video. */}
           <div className="lg:col-span-7">
-            <div className="relative aspect-[9/5] w-full max-w-[864px] mx-auto overflow-hidden bg-[#0D0D0C] border border-[#2C2A26]">
+            <div className="relative aspect-video w-full mx-auto overflow-hidden bg-[#0D0D0C] border border-[#2C2A26]">
               <video
                 ref={videoRef}
-                src={BRAND_INFO.videoSrc}
+                poster={BRAND_INFO.videoPoster}
                 autoPlay
                 muted
                 loop
                 playsInline
                 preload="metadata"
-                width={864}
-                height={480}
-                className="h-full w-full object-scale-down"
+                width={3840}
+                height={2160}
+                className="h-full w-full object-contain"
                 aria-label={t.video.videoAria}
-              />
+              >
+                <source src={BRAND_INFO.video4kSrc} type={'video/mp4; codecs="hvc1"'} media="(min-width: 1024px)" />
+                <source src={BRAND_INFO.videoSrc} type="video/mp4" />
+              </video>
 
               {/* Measured Scrim for Controls */}
               <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/80 via-black/35 to-transparent" />

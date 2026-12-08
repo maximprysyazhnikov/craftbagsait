@@ -26,7 +26,9 @@ export const BRAND_INFO = {
   telegramUrl: 'https://t.me/katrin_pskv',
   instagramHandle: '@prysiazhnikova',
   instagramUrl: 'https://www.instagram.com/prysiazhnikova/',
-  videoSrc: '/assets/aistudio/MiniMax_H3_00003__50121153.mp4',
+  videoSrc: '/assets/videos/seven-handbag-walks-1080p.mp4',
+  video4kSrc: '/assets/videos/seven-handbag-walks-4k.mp4',
+  videoPoster: '/assets/videos/seven-handbag-walks-poster.jpg',
   heroBackgroundVideoSrc: '/assets/aistudio/5757575785_abbe0525.mp4',
 } as const;
 
