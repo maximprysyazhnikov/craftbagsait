@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ProductSummary } from './ProductSummary';
 import { ArrowUpRight, Sparkles } from 'lucide-react';
 import { BagProduct, getTelegramOrderUrl } from '../data/bags';
 import { Language, TranslationSchema } from '../i18n/translations';
@@ -101,6 +102,7 @@ export const BagCard: React.FC<BagCardProps> = ({ bag, language, t, onSelect }) 
           </p>
         </div>
 
+        <ProductSummary bag={bag} language={language}/>
         <div className="mt-5 pt-4 border-t border-[#EFECE4] flex items-center justify-between gap-3">
           <a
             href={getTelegramOrderUrl(language, bag.name)}

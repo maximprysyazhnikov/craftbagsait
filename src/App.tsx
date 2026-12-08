@@ -387,12 +387,12 @@ export default function App() {
           <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1 border-t border-[#E6E1D6] pt-5 text-xs leading-relaxed text-[#6E6961]">
             <span>{t.footer.creditLabel}</span>
             <a
-              href="https://maksymprysiazhnikov.business/"
+              href={BRAND_INFO.creditUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-medium text-[#4A4741] underline underline-offset-4 hover:text-[#141413] transition-colors"
             >
-              <span>{language === 'uk' ? 'Максим Присяжніков' : 'Maksym Prysiazhnikov'}</span>
+              <span>{language === 'uk' ? BRAND_INFO.creditNameUk : BRAND_INFO.creditNameEn}</span>
               <ArrowUpRight className="h-3 w-3 shrink-0" />
             </a>
           </div>

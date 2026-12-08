@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { X, ArrowUpRight, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
 import { BagProduct, BRAND_INFO, getTelegramOrderUrl } from '../data/bags';
 import { Language, TranslationSchema } from '../i18n/translations';
+import { ProductSummary } from './ProductSummary';
 
 interface BagModalProps {
   bag: BagProduct | null;
@@ -148,6 +149,7 @@ export const BagModal: React.FC<BagModalProps> = ({ bag, language, t, onClose })
             >
               {bag.name}
             </h2>
+            <ProductSummary bag={bag} language={language}/>
 
             <p className="mt-4 text-sm sm:text-[15px] leading-relaxed text-[#4A4741]">
               {localized.description}

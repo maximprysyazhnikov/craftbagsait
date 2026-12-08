@@ -1,0 +1,850 @@
+{
+  "bags": [
+    {
+      "id": "riviera-navy-gold",
+      "name": "Riviera Navy & Gold",
+      "category": "signature",
+      "images": [
+        "/assets/aistudio/01-front_4e7a5c8f.png",
+        "/assets/aistudio/02-three-quarter_9131f224.png",
+        "/assets/aistudio/03-top_3f319363.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Limited Edition",
+          "material": "Textured navy beads & brushed gold spheres",
+          "dimensions": "21 × 15 × 7 cm",
+          "hardware": "Gold-tone clasps & woven beaded strap",
+          "craftHours": "16 hours of handweaving",
+          "description": "A sculptural day-to-evening bag featuring contrasting checkered beadwork. Includes a rigid golden top handle and a detachable handwoven crossbody strap.",
+          "imageAlts": [
+            "Riviera Navy & Gold handbag front view with beaded strap",
+            "Riviera Navy & Gold handbag three-quarter angle showing side clasp",
+            "Riviera Navy & Gold handbag top view with golden handle"
+          ]
+        },
+        "uk": {
+          "collection": "Лімітована серія",
+          "material": "Фактурні темно-сині намистини та золоті кульки",
+          "dimensions": "21 × 15 × 7 см",
+          "hardware": "Позолочені карабіни та плетений ремінець",
+          "craftHours": "16 годин ручного плетіння",
+          "description": "Скульптурна вечірня й повсякденна модель із контрастним шаховим плетінням. У комплекті — жорстка золота ручка та довгий знімний плетений ремінець через плече.",
+          "imageAlts": [
+            "Сумка Riviera Navy & Gold — фронтальний вигляд з ремінцем",
+            "Сумка Riviera Navy & Gold — ракурс три чверті з кріпленням",
+            "Сумка Riviera Navy & Gold — вигляд зверху з акцентною золотою ручкою"
+          ]
+        },
+        "es": {
+          "collection": "Edición Limitada",
+          "material": "Cuentas azul marino texturizadas y esferas doradas",
+          "dimensions": "21 × 15 × 7 cm",
+          "hardware": "Mosquetones dorados y correa tejida",
+          "craftHours": "16 horas de tejido a mano",
+          "description": "Modelo escultórico de día y noche con entramado en contraste. Incluye asa rígida dorada y correa larga tejida desmontable para llevar al hombro.",
+          "imageAlts": [
+            "Bolso Riviera Navy & Gold vista frontal con correa",
+            "Bolso Riviera Navy & Gold vista tres cuartos con cierre",
+            "Bolso Riviera Navy & Gold vista superior con asa dorada"
+          ]
+        },
+        "fr": {
+          "collection": "Édition Limitée",
+          "material": "Perles bleu marine texturées et billes dorées",
+          "dimensions": "21 × 15 × 7 cm",
+          "hardware": "Mousquetons dorés et bandoulière tissée",
+          "craftHours": "16 heures de tissage à la main",
+          "description": "Modèle sculptural de jour comme de soirée au motif damier contrasté. Livré avec une poignée rigide dorée et une bandoulière perlée amovible.",
+          "imageAlts": [
+            "Sac Riviera Navy & Gold vue de face avec bandoulière",
+            "Sac Riviera Navy & Gold vue trois-quarts avec fermoir",
+            "Sac Riviera Navy & Gold vue de dessus avec poignée dorée"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    },
+    {
+      "id": "sapphire-facet",
+      "name": "Sapphire Facet",
+      "category": "crystal",
+      "images": [
+        "/assets/aistudio/01-front-ai_9762f6e8.png",
+        "/assets/aistudio/02-three-quarter_5a967ace.png",
+        "/assets/aistudio/03-top-ai_8a339238.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Crystal Line",
+          "material": "Cobalt-blue faceted acrylic crystal beads",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Integrated woven arch handle",
+          "craftHours": "14 hours of handweaving",
+          "description": "Deep sapphire hues and precision geometric facets catch the light from every angle. Its structured frame holds a crisp silhouette effortlessly.",
+          "imageAlts": [
+            "Sapphire Facet cobalt crystal handbag front view",
+            "Sapphire Facet cobalt crystal handbag three-quarter view",
+            "Sapphire Facet cobalt crystal handbag top view"
+          ]
+        },
+        "uk": {
+          "collection": "Кришталева колекція",
+          "material": "Гранований акриловий кришталь кольору кобальт",
+          "dimensions": "20 × 14 × 6 см",
+          "hardware": "Цільноплетена арочна ручка",
+          "craftHours": "14 годин ручного плетіння",
+          "description": "Глибокий сапфіровий відтінок і геометрична огранка кожної намистини заломлюють світло під будь-яким кутом. Жорстка форма бездоганно тримає силует.",
+          "imageAlts": [
+            "Сапфірова кришталева сумка Sapphire Facet — фронтальний вигляд",
+            "Сапфірова кришталева сумка Sapphire Facet — ракурс три чверті",
+            "Сапфірова кришталева сумка Sapphire Facet — вигляд зверху"
+          ]
+        },
+        "es": {
+          "collection": "Colección Cristal",
+          "material": "Cristal acrílico facetado en tono azul cobalto",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Asa arqueada tejida de una pieza",
+          "craftHours": "14 horas de tejido a mano",
+          "description": "Su tono zafiro profundo y el corte geométrico de cada cuenta reflejan la luz desde cualquier ángulo manteniendo una silueta firme.",
+          "imageAlts": [
+            "Bolso azul cobalto Sapphire Facet vista frontal",
+            "Bolso azul cobalto Sapphire Facet vista tres cuartos",
+            "Bolso azul cobalto Sapphire Facet vista superior"
+          ]
+        },
+        "fr": {
+          "collection": "Collection Cristal",
+          "material": "Cristal acrylique facetté bleu cobalt",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Poignée arquée tissée d’un seul tenant",
+          "craftHours": "14 heures de tissage à la main",
+          "description": "Sa teinte saphir profonde et ses facettes géométriques captent la lumière sous tous les angles tout en conservant une silhouette structurée.",
+          "imageAlts": [
+            "Sac cristal bleu cobalt Sapphire Facet vue de face",
+            "Sac cristal bleu cobalt Sapphire Facet vue trois-quarts",
+            "Sac cristal bleu cobalt Sapphire Facet vue de dessus"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    },
+    {
+      "id": "obsidian-noir-tote",
+      "name": "Obsidian Noir Tote",
+      "category": "signature",
+      "images": [
+        "/assets/aistudio/01-front-ai_b5fc68ff.png",
+        "/assets/aistudio/02-three-quarter_44c1d594.png",
+        "/assets/aistudio/03-top-ai_b856a5d1.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Evening Classic",
+          "material": "Jet-black textured & high-gloss beads",
+          "dimensions": "23 × 16 × 8 cm",
+          "hardware": "Twin arched handles with beaded cuffs",
+          "craftHours": "18 hours of handweaving",
+          "description": "A monochrome architectural tote pairing matte textured spheres with mirror-gloss black beads. Spacious enough for evening essentials and city styling.",
+          "imageAlts": [
+            "Obsidian Noir Tote black beaded handbag front view",
+            "Obsidian Noir Tote black beaded handbag three-quarter angle",
+            "Obsidian Noir Tote black beaded handbag top view"
+          ]
+        },
+        "uk": {
+          "collection": "Вечірня класика",
+          "material": "Чорні фактурні та глянцеві намистини",
+          "dimensions": "23 × 16 × 8 см",
+          "hardware": "Подвійні арочні ручки з манжетами",
+          "craftHours": "18 годин ручного плетіння",
+          "description": "Монохромна архітектурна форма, у якій поєднано матові фактурні сфери та дзеркальний чорний глянець. Містка модель для вечірніх виходів і міських образів.",
+          "imageAlts": [
+            "Чорна сумка Obsidian Noir Tote — фронтальний вигляд",
+            "Чорна сумка Obsidian Noir Tote — ракурс три чверті",
+            "Чорна сумка Obsidian Noir Tote — вигляд зверху"
+          ]
+        },
+        "es": {
+          "collection": "Clásico de Noche",
+          "material": "Cuentas negras texturizadas y acabado brillante",
+          "dimensions": "23 × 16 × 8 cm",
+          "hardware": "Doble asa arqueada con detalle tejido",
+          "craftHours": "18 horas de tejido a mano",
+          "description": "Diseño arquitectónico monocromático que combina esferas mate texturizadas y brillo negro espejo. Amplio para eventos nocturnos y looks urbanos.",
+          "imageAlts": [
+            "Bolso negro Obsidian Noir Tote vista frontal",
+            "Bolso negro Obsidian Noir Tote vista tres cuartos",
+            "Bolso negro Obsidian Noir Tote vista superior"
+          ]
+        },
+        "fr": {
+          "collection": "Classique du Soir",
+          "material": "Perles noires texturées et finition brillante",
+          "dimensions": "23 × 16 × 8 cm",
+          "hardware": "Doubles poignées arquées avec manchons perlés",
+          "craftHours": "18 heures de tissage à la main",
+          "description": "Un cabas architectural monochrome mariant sphères mates texturées et éclat noir miroir. Idéal pour le soir comme pour la ville.",
+          "imageAlts": [
+            "Sac noir Obsidian Noir Tote vue de face",
+            "Sac noir Obsidian Noir Tote vue trois-quarts",
+            "Sac noir Obsidian Noir Tote vue de dessus"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    },
+    {
+      "id": "crimson-ruby-mini",
+      "name": "Crimson Ruby Mini",
+      "category": "crystal",
+      "images": [
+        "/assets/aistudio/01-front-ai_d60dcb5e.png",
+        "/assets/aistudio/02-three-quarter_45aa0b53.png",
+        "/assets/aistudio/03-top-ai_de75536b.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Crystal Line",
+          "material": "Rich ruby-red faceted crystal beads",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Detachable silver shoulder chain",
+          "craftHours": "12 hours of handweaving",
+          "description": "An expressive trapezoid mini silhouette in saturated crimson red. Designed as the signature statement piece for monochrome or evening looks.",
+          "imageAlts": [
+            "Crimson Ruby Mini red beaded handbag front view",
+            "Crimson Ruby Mini red beaded handbag three-quarter angle",
+            "Crimson Ruby Mini red beaded handbag top view"
+          ]
+        },
+        "uk": {
+          "collection": "Кришталева колекція",
+          "material": "Насичені червоні грановані намистини",
+          "dimensions": "18 × 13 × 6 см",
+          "hardware": "Знімний срібний ланцюжок на плече",
+          "craftHours": "12 годин ручного плетіння",
+          "description": "Виразна трапецієподібна форма в глибокому рубіново-червоному кольорі. Створена як головний акцент монохромного або вечірнього вбрання.",
+          "imageAlts": [
+            "Червона сумка Crimson Ruby Mini — фронтальний вигляд",
+            "Червона сумка Crimson Ruby Mini — ракурс три чверті",
+            "Червона сумка Crimson Ruby Mini — вигляд зверху"
+          ]
+        },
+        "es": {
+          "collection": "Colección Cristal",
+          "material": "Cuentas facetadas rojo rubí intenso",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Cadena plateada desmontable al hombro",
+          "craftHours": "12 horas de tejido a mano",
+          "description": "Expresiva silueta trapezoidal en tono rojo carmesí. Creada como la pieza protagonista para conjuntos monocromáticos o de noche.",
+          "imageAlts": [
+            "Bolso rojo Crimson Ruby Mini vista frontal",
+            "Bolso rojo Crimson Ruby Mini vista tres cuartos",
+            "Bolso rojo Crimson Ruby Mini vista superior"
+          ]
+        },
+        "fr": {
+          "collection": "Collection Cristal",
+          "material": "Perles facettées rouge rubis intense",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Chaîne argentée amovible pour l’épaule",
+          "craftHours": "12 heures de tissage à la main",
+          "description": "Une mini-silhouette trapèze affirmée d’un rouge carmin profond, pensée comme la pièce maîtresse d’une tenue monochrome ou de soirée.",
+          "imageAlts": [
+            "Sac rouge Crimson Ruby Mini vue de face",
+            "Sac rouge Crimson Ruby Mini vue trois-quarts",
+            "Sac rouge Crimson Ruby Mini vue de dessus"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    },
+    {
+      "id": "ivory-pearl-trapezoid",
+      "name": "Ivory Pearl Trapezoid",
+      "category": "pearl",
+      "images": [
+        "/assets/aistudio/01-front_82af9258.png",
+        "/assets/aistudio/02-three-quarter-ai_6df7dad2.png",
+        "/assets/aistudio/03-top-ai_381a92cb.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Pearl Line",
+          "material": "Lustrous ivory pearl beads",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Silver D-rings & fine chain strap",
+          "craftHours": "13 hours of handweaving",
+          "description": "A delicate ivory-toned trapezoid mini bag. Pairs seamlessly with bridal attire, cocktail dresses, and effortless summer ensembles.",
+          "imageAlts": [
+            "Ivory Pearl Trapezoid mini pearl handbag front view",
+            "Ivory Pearl Trapezoid mini pearl handbag three-quarter view",
+            "Ivory Pearl Trapezoid mini pearl handbag top view"
+          ]
+        },
+        "uk": {
+          "collection": "Перлинна лінія",
+          "material": "Глянцеві намистини під натуральні перли",
+          "dimensions": "18 × 13 × 6 см",
+          "hardware": "Срібні D-кільця та тонкий ланцюжок",
+          "craftHours": "13 годин ручного плетіння",
+          "description": "Ніжна трапецієподібна міні-сумка кольору слонової кістки. Ідеально пасує до весільних, коктейльних і легких літніх образів.",
+          "imageAlts": [
+            "Перлинна міні-сумка Ivory Pearl Trapezoid — фронтальний вигляд",
+            "Перлинна міні-сумка Ivory Pearl Trapezoid — ракурс три чверті",
+            "Перлинна міні-сумка Ivory Pearl Trapezoid — вигляд зверху"
+          ]
+        },
+        "es": {
+          "collection": "Línea Perlas",
+          "material": "Cuentas nacaradas tono marfil",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Anillas plateadas y cadena fina",
+          "craftHours": "13 horas de tejido a mano",
+          "description": "Delicado minibolso trapezoidal en tono marfil. Ideal para bodas, vestidos de cóctel y estilismos veraniegos.",
+          "imageAlts": [
+            "Minibolso Ivory Pearl Trapezoid vista frontal",
+            "Minibolso Ivory Pearl Trapezoid vista tres cuartos",
+            "Minibolso Ivory Pearl Trapezoid vista superior"
+          ]
+        },
+        "fr": {
+          "collection": "Ligne Perles",
+          "material": "Perles nacrées couleur ivoire",
+          "dimensions": "18 × 13 × 6 cm",
+          "hardware": "Anneaux argentés et fine chaîne",
+          "craftHours": "13 heures de tissage à la main",
+          "description": "Un délicat mini-sac trapèze couleur ivoire, idéal pour les mariages, les tenues de cocktail et les looks d’été.",
+          "imageAlts": [
+            "Mini-sac Ivory Pearl Trapezoid vue de face",
+            "Mini-sac Ivory Pearl Trapezoid vue trois-quarts",
+            "Mini-sac Ivory Pearl Trapezoid vue de dessus"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    },
+    {
+      "id": "classic-pearl-tote",
+      "name": "Classic Pearl Arch",
+      "category": "pearl",
+      "images": [
+        "/assets/aistudio/01-front_d56ae189.png",
+        "/assets/aistudio/02-three-quarter-ai_df122063.png",
+        "/assets/aistudio/03-top-ai_ebaf2a8d.png"
+      ],
+      "translations": {
+        "en": {
+          "collection": "Pearl Line",
+          "material": "Milky mother-of-pearl sheen beads",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Tall integrated pearl arch handle",
+          "craftHours": "14 hours of handweaving",
+          "description": "A clean rectangular body crowned by an elongated arched handle. Timeless minimalism that elevates every silhouette without excess.",
+          "imageAlts": [
+            "Classic Pearl Arch rectangular pearl handbag front view",
+            "Classic Pearl Arch rectangular pearl handbag three-quarter angle",
+            "Classic Pearl Arch rectangular pearl handbag top view"
+          ]
+        },
+        "uk": {
+          "collection": "Перлинна лінія",
+          "material": "Перламутрові намистини молочного відтінку",
+          "dimensions": "20 × 14 × 6 см",
+          "hardware": "Висока цільноплетена перлинна ручка",
+          "craftHours": "14 годин ручного плетіння",
+          "description": "Лаконічний прямокутний корпус із витягнутою арочною ручкою. Позачасова класика, що підкреслює витонченість силуету без зайвих деталей.",
+          "imageAlts": [
+            "Перлинна сумка Classic Pearl Arch — фронтальний вигляд",
+            "Перлинна сумка Classic Pearl Arch — ракурс три чверті",
+            "Перлинна сумка Classic Pearl Arch — вигляд зверху"
+          ]
+        },
+        "es": {
+          "collection": "Línea Perlas",
+          "material": "Perlas nacaradas tono leche",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Asa alta arqueada de perlas",
+          "craftHours": "14 horas de tejido a mano",
+          "description": "Cuerpo rectangular limpio con asa arqueada estilizada. Un clásico atemporal que realza la elegancia sin adornos innecesarios.",
+          "imageAlts": [
+            "Bolso Classic Pearl Arch vista frontal",
+            "Bolso Classic Pearl Arch vista tres cuartos",
+            "Bolso Classic Pearl Arch vista superior"
+          ]
+        },
+        "fr": {
+          "collection": "Ligne Perles",
+          "material": "Perles nacrées teinte lait",
+          "dimensions": "20 × 14 × 6 cm",
+          "hardware": "Haute poignée arquée tissée en perles",
+          "craftHours": "14 heures de tissage à la main",
+          "description": "Une coupe rectangulaire épurée surmontée d’une haute poignée arquée. Un classique intemporel d’une grande finesse.",
+          "imageAlts": [
+            "Sac Classic Pearl Arch vue de face",
+            "Sac Classic Pearl Arch vue trois-quarts",
+            "Sac Classic Pearl Arch vue de dessus"
+          ]
+        }
+      },
+      "visible": true,
+      "status": "made-to-order",
+      "price": null
+    }
+  ],
+  "brand": {
+    "name": "PRYSIAZHNIKOVA",
+    "telegramHandle": "@katrin_pskv",
+    "telegramUrl": "https://t.me/katrin_pskv",
+    "instagramHandle": "@prysiazhnikova",
+    "instagramUrl": "https://www.instagram.com/prysiazhnikova/",
+    "videoSrc": "/assets/videos/seven-handbag-walks-1080p.mp4",
+    "video4kSrc": "/assets/videos/seven-handbag-walks-4k.mp4",
+    "videoPoster": "/assets/videos/seven-handbag-walks-poster.jpg",
+    "heroBackgroundVideoSrc": "/assets/aistudio/5757575785_abbe0525.mp4",
+    "creditUrl": "https://maksymprysiazhnikov.business/",
+    "creditNameUk": "Максим Присяжніков",
+    "creditNameEn": "Maksym Prysiazhnikov"
+  },
+  "translations": {
+    "en": {
+      "metaTitle": "PRYSIAZHNIKOVA — Handmade Beaded Bags",
+      "nav": {
+        "collection": "Collection",
+        "video": "Video",
+        "craft": "Atelier",
+        "contacts": "Contact",
+        "order": "Order",
+        "ariaNav": "Primary navigation",
+        "languageMenuAria": "More languages and menu",
+        "moreLanguagesLabel": "More languages",
+        "backToTop": "Back to top"
+      },
+      "hero": {
+        "kicker": "Handmade Beaded Bags · 2026 Collection",
+        "title": "Sculptural bags handwoven from every single bead",
+        "subtitle": "PRYSIAZHNIKOVA unites architectural geometry, light-catching crystal facets, and the delicate lustre of pearls. Every piece is crafted by hand to order with meticulous attention to detail.",
+        "ctaPrimary": "Explore Collection",
+        "ctaTelegram": "Order on Telegram",
+        "telegramLabel": "Direct order on Telegram",
+        "instagramLabel": "Atelier Instagram",
+        "pauseVideoAria": "Pause background video",
+        "playVideoAria": "Play background video",
+        "muteVideoAria": "Mute background video",
+        "unmuteVideoAria": "Unmute background video"
+      },
+      "collection": {
+        "title": "Handwoven Collection",
+        "filterAria": "Filter bags by material",
+        "tabs": {
+          "all": "All Designs",
+          "signature": "Signature & Textured",
+          "crystal": "Crystal",
+          "pearl": "Pearl"
+        },
+        "handmadeLabel": "Handmade",
+        "orderCta": "Order",
+        "detailsCta": "Details",
+        "anglesLabel": "Angle selector",
+        "kicker": "Catalog · {count} designs",
+        "photosCount": "{count} photos",
+        "viewBagAria": "Inspect details for {name}",
+        "angleAria": "View {idx} of {total}"
+      },
+      "modal": {
+        "closeAria": "Close details window",
+        "prevAngleAria": "Previous angle",
+        "nextAngleAria": "Next angle",
+        "handmadeLabel": "Handmade",
+        "materialLabel": "Material",
+        "hardwareLabel": "Hardware",
+        "dimensionsLabel": "Dimensions",
+        "craftLabel": "Craft time",
+        "thumbAlt": "{name} thumbnail {idx}",
+        "orderTelegram": "Order on Telegram ({handle})",
+        "brandInstagram": "Brand Instagram ({handle})"
+      },
+      "video": {
+        "kicker": "Campaign Film · PRYSIAZHNIKOVA",
+        "title": "Light dancing across every faceted bead",
+        "description": "In motion, textured hand-weaving reveals depth of color and crisp architectural form. Every bag holds its silhouette effortlessly, elevating both daytime resort looks and evening attire.",
+        "ctaOrder": "Order a design from the film",
+        "ctaInstagram": "Watch more on Instagram",
+        "featuredBagName": "Riviera Navy & Gold",
+        "videoAria": "PRYSIAZHNIKOVA handmade beaded bags campaign video",
+        "pauseAria": "Pause video",
+        "playAria": "Play video",
+        "muteAria": "Mute video",
+        "unmuteAria": "Unmute video",
+        "caption": "Collection in motion · 2026"
+      },
+      "craft": {
+        "kicker": "Craftsmanship · Bespoke Approach",
+        "title": "How your bag comes to life",
+        "steps": [
+          {
+            "title": "01. Silhouette & Palette Selection",
+            "body": "Choose a model from the catalog or message us on Telegram to customize the bead shade, hardware finish, and handle or strap length."
+          },
+          {
+            "title": "02. Dense Hand-Weaving",
+            "body": "Each bag takes 12 to 18 hours of dedicated handwork. High-tension monofilament and double-secured knots ensure lasting structural shape."
+          },
+          {
+            "title": "03. Packaging & Worldwide Delivery",
+            "body": "Your finished piece is carefully wrapped in a branded dust bag and protective box for safe worldwide shipping."
+          }
+        ],
+        "contactKicker": "Place an Order",
+        "contactTitle": "Ready to choose or commission your custom shade?",
+        "contactBody": "Message us directly on Telegram or explore our latest pieces and styling inspiration on the PRYSIAZHNIKOVA Instagram.",
+        "ctaTelegram": "Order on Telegram",
+        "ctaInstagram": "Instagram"
+      },
+      "footer": {
+        "tagline": "© 2026 PRYSIAZHNIKOVA · Handmade Beaded Bags",
+        "creditLabel": "Website by"
+      },
+      "telegramPrefill": "Hello! I would like to order the handmade bag \"{bagName}\" by PRYSIAZHNIKOVA.",
+      "telegramGeneral": "Hello! I would like to inquire about ordering a handmade bag by PRYSIAZHNIKOVA.",
+      "commerce": {
+        "available": "Available",
+        "made-to-order": "Made to order",
+        "sold": "Sold",
+        "priceOnRequest": "Price on request"
+      }
+    },
+    "uk": {
+      "metaTitle": "PRYSIAZHNIKOVA — Сумки ручної роботи",
+      "nav": {
+        "collection": "Колекція",
+        "video": "Відео",
+        "craft": "Майстерня",
+        "contacts": "Контакти",
+        "order": "Замовити",
+        "ariaNav": "Основна навігація",
+        "languageMenuAria": "Додаткові мови та меню",
+        "moreLanguagesLabel": "Інші мови",
+        "backToTop": "Нагору"
+      },
+      "hero": {
+        "kicker": "Авторські сумки ручної роботи · Колекція 2026",
+        "title": "Скульптурні сумки, сплетені вручну з кожної намистини",
+        "subtitle": "PRYSIAZHNIKOVA — це поєднання бездоганної геометрії, гри світла на гранях кришталю та делікатного блиску перлин. Кожен виріб створюється вручну під замовлення з увагою до найменшої деталі.",
+        "ctaPrimary": "Дивитись колекцію",
+        "ctaTelegram": "Замовити в Telegram",
+        "telegramLabel": "Пряме замовлення в Telegram",
+        "instagramLabel": "Instagram ательє",
+        "pauseVideoAria": "Призупинити фонове відео",
+        "playVideoAria": "Відтворити фонове відео",
+        "muteVideoAria": "Вимкнути звук фонового відео",
+        "unmuteVideoAria": "Увімкнути звук фонового відео"
+      },
+      "collection": {
+        "title": "Колекція ручного плетіння",
+        "filterAria": "Фільтр моделей за матеріалом",
+        "tabs": {
+          "all": "Усі моделі",
+          "signature": "Фактурні та акцентні",
+          "crystal": "Кришталь",
+          "pearl": "Перлини"
+        },
+        "handmadeLabel": "Ручна робота",
+        "orderCta": "Замовити",
+        "detailsCta": "Детальніше",
+        "anglesLabel": "Перемикач ракурсів",
+        "kicker": "Каталог виробів · {count} моделей",
+        "photosCount": "{count} фото",
+        "viewBagAria": "Переглянути деталі сумки {name}",
+        "angleAria": "Ракурс {idx} з {total}"
+      },
+      "modal": {
+        "closeAria": "Закрити вікно перегляду",
+        "prevAngleAria": "Попередній ракурс",
+        "nextAngleAria": "Наступний ракурс",
+        "handmadeLabel": "Ручна робота",
+        "materialLabel": "Матеріал",
+        "hardwareLabel": "Фурнітура",
+        "dimensionsLabel": "Розміри",
+        "craftLabel": "Виготовлення",
+        "thumbAlt": "{name} мініатюра {idx}",
+        "orderTelegram": "Замовити в Telegram ({handle})",
+        "brandInstagram": "Instagram бренду ({handle})"
+      },
+      "video": {
+        "kicker": "Кампейн колекції · PRYSIAZHNIKOVA",
+        "title": "Гра світла в кожній грані намистин",
+        "description": "У русі фактурне плетіння розкриває глибину кольору та архітектуру силуету. Кожна сумка тримає форму, підкреслює лінію рухів і доповнює як денний круїзний образ, так і вечірній вихід.",
+        "ctaOrder": "Замовити сумку з відео",
+        "ctaInstagram": "Дивитись більше в Instagram",
+        "featuredBagName": "Riviera Navy & Gold",
+        "videoAria": "Відео кампейну сумок ручної роботи PRYSIAZHNIKOVA",
+        "pauseAria": "Призупинити відео",
+        "playAria": "Відтворити відео",
+        "muteAria": "Вимкнути звук",
+        "unmuteAria": "Увімкнути звук",
+        "caption": "Колекція в русі · 2026"
+      },
+      "craft": {
+        "kicker": "Процес створення · Індивідуальний підхід",
+        "title": "Як народжується ваша сумка",
+        "steps": [
+          {
+            "title": "01. Вибір силуету та палітри",
+            "body": "Оберіть модель із каталогу або напишіть у Telegram для підбору відтінку намистин, типу фурнітури та довжини ручки чи ланцюжка."
+          },
+          {
+            "title": "02. Щільне ручне плетіння",
+            "body": "На створення однієї сумки йде від 12 до 18 годин кропіткої роботи. Міцна волосінь і подвійна фіксація вузлів гарантують ідеальну форму."
+          },
+          {
+            "title": "03. Пакування та відправка",
+            "body": "Готовий виріб дбайливо пакується у фірмовий мішечок і коробку, щоб безпечно дістатися до вас у будь-яку точку світу."
+          }
+        ],
+        "contactKicker": "Оформлення замовлення",
+        "contactTitle": "Готові обрати або замовити свій особливий колір?",
+        "contactBody": "Напишіть нам напряму в Telegram або перегляньте нові роботи та примірки в Instagram бренду PRYSIAZHNIKOVA.",
+        "ctaTelegram": "Замовити в Telegram",
+        "ctaInstagram": "Instagram"
+      },
+      "footer": {
+        "tagline": "© 2026 PRYSIAZHNIKOVA · Сумки ручної роботи",
+        "creditLabel": "Розробка сайту —"
+      },
+      "telegramPrefill": "Вітаю! Хочу замовити сумку ручної роботи «{bagName}» від PRYSIAZHNIKOVA.",
+      "telegramGeneral": "Вітаю! Хочу замовити сумку ручної роботи від PRYSIAZHNIKOVA.",
+      "commerce": {
+        "available": "У наявності",
+        "made-to-order": "Під замовлення",
+        "sold": "Продано",
+        "priceOnRequest": "Ціна за запитом"
+      }
+    },
+    "es": {
+      "metaTitle": "PRYSIAZHNIKOVA — Bolsos artesanales de cuentas",
+      "nav": {
+        "collection": "Colección",
+        "video": "Vídeo",
+        "craft": "Taller",
+        "contacts": "Contacto",
+        "order": "Pedir",
+        "ariaNav": "Navegación principal",
+        "languageMenuAria": "Más idiomas y menú",
+        "moreLanguagesLabel": "Más idiomas",
+        "backToTop": "Volver arriba"
+      },
+      "hero": {
+        "kicker": "Bolsos artesanales de cuentas · Colección 2026",
+        "title": "Bolsos escultóricos tejidos a mano cuenta a cuenta",
+        "subtitle": "PRYSIAZHNIKOVA une geometría arquitectónica, facetas de cristal luminosas y el brillo delicado de las perlas. Cada pieza se elabora a mano bajo pedido cuidando cada detalle.",
+        "ctaPrimary": "Ver colección",
+        "ctaTelegram": "Pedir por Telegram",
+        "telegramLabel": "Pedido directo en Telegram",
+        "instagramLabel": "Instagram del taller",
+        "pauseVideoAria": "Pausar vídeo de fondo",
+        "playVideoAria": "Reproducir vídeo de fondo",
+        "muteVideoAria": "Silenciar vídeo de fondo",
+        "unmuteVideoAria": "Activar sonido del vídeo de fondo"
+      },
+      "collection": {
+        "title": "Colección tejida a mano",
+        "filterAria": "Filtrar modelos por material",
+        "tabs": {
+          "all": "Todos",
+          "signature": "Textura y Firma",
+          "crystal": "Cristal",
+          "pearl": "Perlas"
+        },
+        "handmadeLabel": "Hecho a mano",
+        "orderCta": "Pedir",
+        "detailsCta": "Detalles",
+        "anglesLabel": "Selector de ángulos",
+        "kicker": "Catálogo · {count} modelos",
+        "photosCount": "{count} fotos",
+        "viewBagAria": "Ver detalles de {name}",
+        "angleAria": "Vista {idx} de {total}"
+      },
+      "modal": {
+        "closeAria": "Cerrar ventana de detalles",
+        "prevAngleAria": "Ángulo anterior",
+        "nextAngleAria": "Siguiente ángulo",
+        "handmadeLabel": "Hecho a mano",
+        "materialLabel": "Material",
+        "hardwareLabel": "Herrajes",
+        "dimensionsLabel": "Dimensiones",
+        "craftLabel": "Elaboración",
+        "thumbAlt": "{name} miniatura {idx}",
+        "orderTelegram": "Pedir en Telegram ({handle})",
+        "brandInstagram": "Instagram de la marca ({handle})"
+      },
+      "video": {
+        "kicker": "Vídeo de campaña · PRYSIAZHNIKOVA",
+        "title": "La luz bailando en cada faceta",
+        "description": "En movimiento, el tejido artesanal revela la profundidad del color y una silueta impecable. Cada bolso mantiene su estructura y realza tanto estilismos de día como looks de noche.",
+        "ctaOrder": "Pedir modelo del vídeo",
+        "ctaInstagram": "Ver más en Instagram",
+        "featuredBagName": "Riviera Navy & Gold",
+        "videoAria": "Vídeo de campaña de bolsos artesanales PRYSIAZHNIKOVA",
+        "pauseAria": "Pausar vídeo",
+        "playAria": "Reproducir vídeo",
+        "muteAria": "Silenciar vídeo",
+        "unmuteAria": "Activar sonido",
+        "caption": "Colección en movimiento · 2026"
+      },
+      "craft": {
+        "kicker": "Artesanía · Enfoque a medida",
+        "title": "Cómo cobra vida tu bolso",
+        "steps": [
+          {
+            "title": "01. Elección de silueta y tono",
+            "body": "Elige un diseño del catálogo o escríbenos por Telegram para personalizar el color de las cuentas, los herrajes y el largo de la asa o cadena."
+          },
+          {
+            "title": "02. Tejido manual firme",
+            "body": "Cada bolso requiere entre 12 y 18 horas de trabajo manual. El hilo de alta resistencia y los nudos dobles aseguran una estructura perfecta."
+          },
+          {
+            "title": "03. Empaque y envío global",
+            "body": "Cada pieza se prepara en su funda protectora y caja de presentación para viajar con total seguridad a cualquier país."
+          }
+        ],
+        "contactKicker": "Realizar pedido",
+        "contactTitle": "¿Lista para elegir o encargar tu color especial?",
+        "contactBody": "Escríbenos directamente por Telegram o descubre nuestras creaciones más recientes en el Instagram de PRYSIAZHNIKOVA.",
+        "ctaTelegram": "Pedir en Telegram",
+        "ctaInstagram": "Instagram"
+      },
+      "footer": {
+        "tagline": "© 2026 PRYSIAZHNIKOVA · Bolsos hechos a mano",
+        "creditLabel": "Sitio web por"
+      },
+      "telegramPrefill": "¡Hola! Me gustaría pedir el bolso hecho a mano \"{bagName}\" de PRYSIAZHNIKOVA.",
+      "telegramGeneral": "¡Hola! Me gustaría pedir un bolso hecho a mano de PRYSIAZHNIKOVA.",
+      "commerce": {
+        "available": "Disponible",
+        "made-to-order": "Por encargo",
+        "sold": "Vendido",
+        "priceOnRequest": "Precio a consultar"
+      }
+    },
+    "fr": {
+      "metaTitle": "PRYSIAZHNIKOVA — Sacs perlés faits main",
+      "nav": {
+        "collection": "Collection",
+        "video": "Vidéo",
+        "craft": "Atelier",
+        "contacts": "Contact",
+        "order": "Commander",
+        "ariaNav": "Navigation principale",
+        "languageMenuAria": "Autres langues et menu",
+        "moreLanguagesLabel": "Autres langues",
+        "backToTop": "Retour en haut"
+      },
+      "hero": {
+        "kicker": "Sacs perlés faits main · Collection 2026",
+        "title": "Des sacs sculpturaux tissés à la main perle après perle",
+        "subtitle": "PRYSIAZHNIKOVA réunit géométrie architecturale, éclats de cristal facetté et douceur nacrée des perles. Chaque création est façonnée à la main sur commande avec une précision absolue.",
+        "ctaPrimary": "Voir la collection",
+        "ctaTelegram": "Commander sur Telegram",
+        "telegramLabel": "Commande directe sur Telegram",
+        "instagramLabel": "Instagram de l’atelier",
+        "pauseVideoAria": "Mettre la vidéo en pause",
+        "playVideoAria": "Lire la vidéo d’arrière-plan",
+        "muteVideoAria": "Couper le son de la vidéo",
+        "unmuteVideoAria": "Activer le son de la vidéo"
+      },
+      "collection": {
+        "title": "Collection tissée main",
+        "filterAria": "Filtrer les modèles par matière",
+        "tabs": {
+          "all": "Tous les modèles",
+          "signature": "Signature & Texturé",
+          "crystal": "Cristal",
+          "pearl": "Perles"
+        },
+        "handmadeLabel": "Fait main",
+        "orderCta": "Commander",
+        "detailsCta": "Détails",
+        "anglesLabel": "Sélecteur d’angles",
+        "kicker": "Catalogue · {count} modèles",
+        "photosCount": "{count} photos",
+        "viewBagAria": "Voir les détails de {name}",
+        "angleAria": "Vue {idx} sur {total}"
+      },
+      "modal": {
+        "closeAria": "Fermer la fenêtre",
+        "prevAngleAria": "Angle précédent",
+        "nextAngleAria": "Angle suivant",
+        "handmadeLabel": "Fait main",
+        "materialLabel": "Matière",
+        "hardwareLabel": "Fermoirs & anse",
+        "dimensionsLabel": "Dimensions",
+        "craftLabel": "Confection",
+        "thumbAlt": "{name} miniature {idx}",
+        "orderTelegram": "Commander sur Telegram ({handle})",
+        "brandInstagram": "Instagram de la marque ({handle})"
+      },
+      "video": {
+        "kicker": "Film de campagne · PRYSIAZHNIKOVA",
+        "title": "La lumière vibrante sur chaque facette",
+        "description": "En mouvement, le tissage artisanal révèle toute la profondeur des teintes et une ligne architecturale nette. Chaque sac garde sa tenue et sublime aussi bien une silhouette estivale qu’une tenue de soirée.",
+        "ctaOrder": "Commander le modèle du film",
+        "ctaInstagram": "Voir plus sur Instagram",
+        "featuredBagName": "Riviera Navy & Gold",
+        "videoAria": "Vidéo de campagne des sacs faits main PRYSIAZHNIKOVA",
+        "pauseAria": "Mettre en pause",
+        "playAria": "Lire la vidéo",
+        "muteAria": "Couper le son",
+        "unmuteAria": "Activer le son",
+        "caption": "Collection en mouvement · 2026"
+      },
+      "craft": {
+        "kicker": "Savoir-faire · Sur-mesure",
+        "title": "Comment naît votre sac",
+        "steps": [
+          {
+            "title": "01. Choix du modèle et des teintes",
+            "body": "Sélectionnez une création du catalogue ou écrivez-nous sur Telegram pour personnaliser la couleur des perles, les finitions métalliques et la longueur de la chaîne."
+          },
+          {
+            "title": "02. Tissage artisanal dense",
+            "body": "Chaque pièce demande 12 à 18 heures de travail minutieux à la main. Un fil haute ténacité et des nœuds doublés garantissent une tenue irréprochable."
+          },
+          {
+            "title": "03. Écrin & livraison internationale",
+            "body": "Votre sac est soigneusement protégé dans son pochon et son coffret pour voyager en toute sécurité partout dans le monde."
+          }
+        ],
+        "contactKicker": "Passer commande",
+        "contactTitle": "Prête à choisir ou commander votre teinte sur mesure ?",
+        "contactBody": "Écrivez-nous directement sur Telegram ou découvrez nos dernières créations et essayages sur l’Instagram PRYSIAZHNIKOVA.",
+        "ctaTelegram": "Commander sur Telegram",
+        "ctaInstagram": "Instagram"
+      },
+      "footer": {
+        "tagline": "© 2026 PRYSIAZHNIKOVA · Sacs faits main",
+        "creditLabel": "Site réalisé par"
+      },
+      "telegramPrefill": "Bonjour ! Je souhaite commander le sac fait main « {bagName} » de PRYSIAZHNIKOVA.",
+      "telegramGeneral": "Bonjour ! Je souhaite commander un sac fait main PRYSIAZHNIKOVA.",
+      "commerce": {
+        "available": "Disponible",
+        "made-to-order": "Sur commande",
+        "sold": "Vendu",
+        "priceOnRequest": "Prix sur demande"
+      }
+    }
+  }
+}

@@ -7,3 +7,5 @@ coverage/
 .env*
 !.env.example
 .railway/
+data/
+test-results/
