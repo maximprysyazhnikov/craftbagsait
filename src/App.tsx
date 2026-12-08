@@ -132,8 +132,8 @@ export default function App() {
       <main className="flex-1">
         {/* Text and film have separate space so the source stays sharp and uncropped. */}
         <section id="top" className="bg-[#11100E] text-[#FAF9F6] pb-7 sm:pb-9">
-          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-9 px-5 pt-10 pb-2 sm:gap-12 sm:px-8 sm:pt-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12 lg:px-12 lg:pt-20">
-            <div className="min-w-0 max-w-xl">
+          <div className="hero-layout mx-auto w-full max-w-[1400px] px-5 pt-7 pb-2 sm:px-8 sm:pt-10 lg:px-12 lg:pt-20">
+            <div className="hero-intro min-w-0 max-w-xl">
               <p className="text-xs sm:text-sm text-[#D6CFC3] tracking-wide">
                 {t.hero.kicker}
               </p>
@@ -142,40 +142,8 @@ export default function App() {
                 {t.hero.title}
               </h1>
 
-              <p className="mt-5 max-w-lg text-sm sm:text-base leading-relaxed text-[#CFC8BC]">
-                {t.hero.subtitle}
-              </p>
-
-              <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3">
-                <a
-                  href="#collection"
-                  className="sm:col-span-2 lg:col-span-1 xl:col-span-2 inline-flex items-center justify-center bg-[#FAF9F6] text-[#141413] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#E8E2D7] transition-colors duration-150 whitespace-nowrap shrink-0"
-                >
-                  {t.hero.ctaPrimary}
-                </a>
-
-                <a
-                  href={getTelegramOrderUrl(language)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150 whitespace-nowrap shrink-0"
-                >
-                  <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
-                  <span>{t.hero.ctaTelegram}</span>
-                </a>
-                <a
-                  href={BRAND_INFO.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150"
-                >
-                  <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
-                  <span>Instagram</span>
-                </a>
-              </div>
-
             </div>
-            <div className="relative isolate w-full min-w-0 max-w-[864px] justify-self-center overflow-hidden border border-white/15 bg-[#1C1B18] shadow-2xl">
+            <div className="hero-film relative isolate w-full min-w-0 max-w-[864px] justify-self-center overflow-hidden border border-white/15 bg-[#1C1B18] shadow-2xl">
               <video
                 ref={heroVideoRef}
                 src={BRAND_INFO.heroBackgroundVideoSrc}
@@ -211,6 +179,40 @@ export default function App() {
               {heroVideoMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
             </button>
           </div>
+            </div>
+            <div className="hero-details min-w-0 max-w-xl">
+              <p className="max-w-lg text-sm sm:text-base leading-relaxed text-[#CFC8BC]">
+                {t.hero.subtitle}
+              </p>
+
+              <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3">
+                <a
+                  href="#collection"
+                  className="sm:col-span-2 lg:col-span-1 xl:col-span-2 inline-flex items-center justify-center bg-[#FAF9F6] text-[#141413] px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-[#E8E2D7] transition-colors duration-150 whitespace-nowrap shrink-0"
+                >
+                  {t.hero.ctaPrimary}
+                </a>
+
+                <a
+                  href={getTelegramOrderUrl(language)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150 whitespace-nowrap shrink-0"
+                >
+                  <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
+                  <span>{t.hero.ctaTelegram}</span>
+                </a>
+                <a
+                  href={BRAND_INFO.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150"
+                >
+                  <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
+                  <span>Instagram</span>
+                </a>
+              </div>
+
             </div>
           </div>
           <SectionArrow href="#collection" label={t.nav.collection} dark />

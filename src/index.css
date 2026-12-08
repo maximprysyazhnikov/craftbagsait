@@ -28,3 +28,24 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.hero-layout {
+  display: grid;
+  grid-template-areas: "intro" "film" "details";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+.hero-intro { grid-area: intro; }
+.hero-film { grid-area: film; }
+.hero-details { grid-area: details; }
+
+@media (min-width: 1024px) {
+  .hero-layout {
+    grid-template-areas: "intro film" "details film";
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    column-gap: 48px;
+    row-gap: 20px;
+    align-items: start;
+  }
+  .hero-film { align-self: center; }
+}
