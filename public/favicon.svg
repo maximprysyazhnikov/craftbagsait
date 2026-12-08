@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>PRYSIAZHNIKOVA</title>
+  <rect width="64" height="64" rx="16" fill="#141413"/>
+  <path fill="#FAF9F6" fill-rule="evenodd" d="M17 14h18c11 0 17 5 17 13s-6 13-17 13h-7v9h6v3H17v-3h5V17h-5zm11 3v20h6c8 0 12-3 12-10S42 17 34 17z"/>
+  <g fill="#C9AE7C">
+    <circle cx="42" cy="49" r="3"/>
+    <circle cx="51" cy="46" r="2.5"/>
+    <circle cx="56" cy="39" r="2"/>
+  </g>
+</svg>
