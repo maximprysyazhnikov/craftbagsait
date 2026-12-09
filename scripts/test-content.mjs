@@ -17,13 +17,17 @@ try{
  async function save(){const [response]=await Promise.all([page.waitForResponse(r=>r.url().endsWith('/api/admin/content')&&r.request().method()==='PUT'),page.getByRole('button',{name:'Зберегти зміни',exact:true}).click()]);assert.equal(response.status(),200);}
  const names={en:'English · EN',uk:'Українська · UA',es:'Español · ES',fr:'Français · FR'};
  for(const [lang,name]of Object.entries(names)){
-  await page.getByRole('button',{name,exact:true}).click();await page.getByRole('button',{name:/^Як створюється сумка/}).click();await page.getByLabel('Заголовок',{exact:true}).first().fill('Craft heading '+lang);await page.getByLabel('Текст',{exact:true}).first().fill('Craft step body '+lang);await save();
+  await page.getByRole('button',{name,exact:true}).click();await page.getByRole('button',{name:/^Назва та опис сторінки/}).click();
+  await page.getByRole('group',{name:'Відео колекції',exact:true}).getByLabel('Заголовок',{exact:true}).fill('Video heading '+lang);
+  await page.getByRole('group',{name:'Як створюється сумка',exact:true}).getByLabel('Заголовок',{exact:true}).first().fill('Craft heading '+lang);
+  await page.getByRole('button',{name:/^Як створюється сумка/}).click();assert.equal(await page.getByLabel('Заголовок',{exact:true}).first().inputValue(),'Craft heading '+lang);await page.getByLabel('Текст',{exact:true}).first().fill('Craft step body '+lang);await save();
   await page.getByRole('button',{name:/^Оформлення замовлення/}).click();await page.getByLabel('Заголовок контактного блоку',{exact:true}).fill('Contact heading '+lang);await save();
   const preview=page.getByRole('link',{name:'Переглянути на сайті ↗'});assert.equal(await preview.getAttribute('href'),'/?lang='+lang+'#contacts');
   const storefront=await context.newPage();
-  for(const width of [1440,390]){await storefront.setViewportSize({width,height:1000});await storefront.goto(base+'/?lang='+lang+'#craft');await storefront.getByRole('heading',{name:'Craft heading '+lang,exact:true}).waitFor();await storefront.getByText('Craft step body '+lang,{exact:true}).waitFor();await storefront.getByRole('heading',{name:'Contact heading '+lang,exact:true}).waitFor();assert.equal(await storefront.locator('html').getAttribute('lang'),lang);assert.ok(await storefront.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+  for(const width of [1440,390]){await storefront.setViewportSize({width,height:1000});await storefront.goto(base+'/?lang='+lang+'#craft');await storefront.getByRole('heading',{name:'Craft heading '+lang,exact:true}).waitFor();await storefront.getByRole('heading',{name:'Video heading '+lang,exact:true}).waitFor();await storefront.getByText('Craft step body '+lang,{exact:true}).waitFor();await storefront.getByRole('heading',{name:'Contact heading '+lang,exact:true}).waitFor();assert.equal(await storefront.locator('html').getAttribute('lang'),lang);assert.ok(await storefront.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
   await storefront.reload();await storefront.getByRole('heading',{name:'Craft heading '+lang,exact:true}).waitFor();await storefront.close();
  }
+ await page.getByRole('button',{name:/^Назва та опис сторінки/}).click();await page.getByRole('group',{name:'Відео колекції',exact:true}).waitFor();
  await mkdir('test-results',{recursive:true});await page.screenshot({path:'test-results/admin-text-sections.png',fullPage:true});await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:'test-results/admin-text-sections-mobile.png',fullPage:true});
  assert.deepEqual(errors,[]);console.log('PASS: exact screenshot text found in editor; all 4 languages edited independently; craft steps and contact texts appear on desktop/mobile; language survives reload; preview links and mobile editor work.');
 }finally{await browser?.close();child.kill();}
