@@ -12,3 +12,10 @@ const custom=structuredClone(old);custom.bags[3].images=['/uploads/custom.webp']
 for(const b of old.bags.filter(b=>!updates.some(u=>u.id===b.id)))assert.deepEqual(next.bags.find(n=>n.id===b.id),b);
 assert.deepEqual(old.bags[3].images,updates[0].oldImages);
 console.log('Approved photo migration: passed');
+const completion=JSON.parse(fs.readFileSync('server/photo-completion.json','utf8'));
+const completed=updateApprovedPhotos(next,completion);
+for(const b of completed.bags){assert.equal(b.images.length,3);for(const t of Object.values(b.translations))assert.equal(t.imageAlts.length,3);}
+assert.deepEqual(updateApprovedPhotos(completed,completion),completed);
+assert.equal(completed.bags[3].price,987);assert.equal(completed.bags[3].translations.uk.description,'Власний опис');
+assert.deepEqual(updateApprovedPhotos(custom,completion).bags[3],custom.bags[3]);
+console.log('Three-photo completion: passed');

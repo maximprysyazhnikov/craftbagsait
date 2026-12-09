@@ -1,0 +1,69 @@
+[
+  {
+    "id": "crimson-ruby-mini",
+    "oldImages": [
+      "/assets/products-v2/red-front.png",
+      "/assets/products-v2/red-side.png"
+    ],
+    "images": [
+      "/assets/products-v2/red-front.png",
+      "/assets/products-v2/red-side.png",
+      "/assets/products-v2/red-overhead.png"
+    ],
+    "imageAlts": {
+      "en": [
+        "Crimson Ruby Mini red beaded handbag front view",
+        "Crimson Ruby Mini red beaded handbag three-quarter angle",
+        "Crimson Ruby Mini — overhead view"
+      ],
+      "uk": [
+        "Червона сумка Crimson Ruby Mini — фронтальний вигляд",
+        "Червона сумка Crimson Ruby Mini — ракурс три чверті",
+        "Crimson Ruby Mini — вигляд зверху"
+      ],
+      "es": [
+        "Bolso rojo Crimson Ruby Mini vista frontal",
+        "Bolso rojo Crimson Ruby Mini vista tres cuartos",
+        "Crimson Ruby Mini — vista desde arriba"
+      ],
+      "fr": [
+        "Sac rouge Crimson Ruby Mini vue de face",
+        "Sac rouge Crimson Ruby Mini vue trois-quarts",
+        "Crimson Ruby Mini — vue de dessus"
+      ]
+    }
+  },
+  {
+    "id": "ivory-pearl-trapezoid",
+    "oldImages": [
+      "/assets/products-v2/ivory-front.png"
+    ],
+    "images": [
+      "/assets/products-v2/ivory-front.png",
+      "/assets/products-v2/ivory-three-quarter.png",
+      "/assets/products-v2/ivory-detail.png"
+    ],
+    "imageAlts": {
+      "en": [
+        "Ivory Pearl Trapezoid mini pearl handbag front view",
+        "Ivory Pearl Trapezoid — three-quarter view",
+        "Ivory Pearl Trapezoid — handle and beadwork detail"
+      ],
+      "uk": [
+        "Перлинна міні-сумка Ivory Pearl Trapezoid — фронтальний вигляд",
+        "Ivory Pearl Trapezoid — ракурс три чверті",
+        "Ivory Pearl Trapezoid — деталі ручки та плетіння"
+      ],
+      "es": [
+        "Minibolso Ivory Pearl Trapezoid vista frontal",
+        "Ivory Pearl Trapezoid — vista tres cuartos",
+        "Ivory Pearl Trapezoid — detalle del asa y las perlas"
+      ],
+      "fr": [
+        "Mini-sac Ivory Pearl Trapezoid vue de face",
+        "Ivory Pearl Trapezoid — vue trois-quarts",
+        "Ivory Pearl Trapezoid — détail de l’anse et du tissage"
+      ]
+    }
+  }
+]

@@ -207,7 +207,8 @@
       "category": "crystal",
       "images": [
         "/assets/products-v2/red-front.png",
-        "/assets/products-v2/red-side.png"
+        "/assets/products-v2/red-side.png",
+        "/assets/products-v2/red-overhead.png"
       ],
       "translations": {
         "en": {
@@ -219,7 +220,8 @@
           "description": "An expressive trapezoid mini silhouette in saturated crimson red. Designed as the signature statement piece for monochrome or evening looks.",
           "imageAlts": [
             "Crimson Ruby Mini red beaded handbag front view",
-            "Crimson Ruby Mini red beaded handbag three-quarter angle"
+            "Crimson Ruby Mini red beaded handbag three-quarter angle",
+            "Crimson Ruby Mini — overhead view"
           ]
         },
         "uk": {
@@ -231,7 +233,8 @@
           "description": "Виразна трапецієподібна форма в глибокому рубіново-червоному кольорі. Створена як головний акцент монохромного або вечірнього вбрання.",
           "imageAlts": [
             "Червона сумка Crimson Ruby Mini — фронтальний вигляд",
-            "Червона сумка Crimson Ruby Mini — ракурс три чверті"
+            "Червона сумка Crimson Ruby Mini — ракурс три чверті",
+            "Crimson Ruby Mini — вигляд зверху"
           ]
         },
         "es": {
@@ -243,7 +246,8 @@
           "description": "Expresiva silueta trapezoidal en tono rojo carmesí. Creada como la pieza protagonista para conjuntos monocromáticos o de noche.",
           "imageAlts": [
             "Bolso rojo Crimson Ruby Mini vista frontal",
-            "Bolso rojo Crimson Ruby Mini vista tres cuartos"
+            "Bolso rojo Crimson Ruby Mini vista tres cuartos",
+            "Crimson Ruby Mini — vista desde arriba"
           ]
         },
         "fr": {
@@ -255,7 +259,8 @@
           "description": "Une mini-silhouette trapèze affirmée d’un rouge carmin profond, pensée comme la pièce maîtresse d’une tenue monochrome ou de soirée.",
           "imageAlts": [
             "Sac rouge Crimson Ruby Mini vue de face",
-            "Sac rouge Crimson Ruby Mini vue trois-quarts"
+            "Sac rouge Crimson Ruby Mini vue trois-quarts",
+            "Crimson Ruby Mini — vue de dessus"
           ]
         }
       },
@@ -268,7 +273,9 @@
       "name": "Ivory Pearl Trapezoid",
       "category": "pearl",
       "images": [
-        "/assets/products-v2/ivory-front.png"
+        "/assets/products-v2/ivory-front.png",
+        "/assets/products-v2/ivory-three-quarter.png",
+        "/assets/products-v2/ivory-detail.png"
       ],
       "translations": {
         "en": {
@@ -279,7 +286,9 @@
           "craftHours": "13 hours of handweaving",
           "description": "A delicate ivory-toned trapezoid mini bag. Pairs seamlessly with bridal attire, cocktail dresses, and effortless summer ensembles.",
           "imageAlts": [
-            "Ivory Pearl Trapezoid mini pearl handbag front view"
+            "Ivory Pearl Trapezoid mini pearl handbag front view",
+            "Ivory Pearl Trapezoid — three-quarter view",
+            "Ivory Pearl Trapezoid — handle and beadwork detail"
           ]
         },
         "uk": {
@@ -290,7 +299,9 @@
           "craftHours": "13 годин ручного плетіння",
           "description": "Ніжна трапецієподібна міні-сумка кольору слонової кістки. Ідеально пасує до весільних, коктейльних і легких літніх образів.",
           "imageAlts": [
-            "Перлинна міні-сумка Ivory Pearl Trapezoid — фронтальний вигляд"
+            "Перлинна міні-сумка Ivory Pearl Trapezoid — фронтальний вигляд",
+            "Ivory Pearl Trapezoid — ракурс три чверті",
+            "Ivory Pearl Trapezoid — деталі ручки та плетіння"
           ]
         },
         "es": {
@@ -301,7 +312,9 @@
           "craftHours": "13 horas de tejido a mano",
           "description": "Delicado minibolso trapezoidal en tono marfil. Ideal para bodas, vestidos de cóctel y estilismos veraniegos.",
           "imageAlts": [
-            "Minibolso Ivory Pearl Trapezoid vista frontal"
+            "Minibolso Ivory Pearl Trapezoid vista frontal",
+            "Ivory Pearl Trapezoid — vista tres cuartos",
+            "Ivory Pearl Trapezoid — detalle del asa y las perlas"
           ]
         },
         "fr": {
@@ -312,7 +325,9 @@
           "craftHours": "13 heures de tissage à la main",
           "description": "Un délicat mini-sac trapèze couleur ivoire, idéal pour les mariages, les tenues de cocktail et les looks d’été.",
           "imageAlts": [
-            "Mini-sac Ivory Pearl Trapezoid vue de face"
+            "Mini-sac Ivory Pearl Trapezoid vue de face",
+            "Ivory Pearl Trapezoid — vue trois-quarts",
+            "Ivory Pearl Trapezoid — détail de l’anse et du tissage"
           ]
         }
       },

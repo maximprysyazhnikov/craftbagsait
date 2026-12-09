@@ -8,6 +8,7 @@ import helmet from 'helmet';
 import sharp from 'sharp';
 import { rateLimit } from 'express-rate-limit';
 import { updateApprovedPhotos } from './photo-update.mjs';
+import photoCompletion from './photo-completion.json' with { type: 'json' };
 
 export function backend(app, express) {
  const dir = path.resolve(process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || 'data');
@@ -23,16 +24,18 @@ export function backend(app, express) {
  const defaults=JSON.parse(readFileSync(new URL('./seed.json',import.meta.url),'utf8'));
  if(!get('content')) put('content',defaults);
  else {const c=get('content');c.brand={...defaults.brand,...c.brand};for(const lang of Object.keys(defaults.translations))c.translations[lang]={...defaults.translations[lang],...c.translations[lang]};put('content',c);}
- if(!get('migration:approved-photos-v2')) {
+ for(const [migration,updates] of [['approved-photos-v2',undefined],['three-photos-v3',photoCompletion]]) {
+ if(!get('migration:'+migration)) {
   const current=get('content');
-  const updated=updateApprovedPhotos(current);
+  const updated=updateApprovedPhotos(current,updates);
   db.exec('BEGIN IMMEDIATE');
   try {
-   put('backup:before-approved-photos-v2',current);
+   put('backup:before-'+migration,current);
    put('content',updated);
-   put('migration:approved-photos-v2',true);
+   put('migration:'+migration,true);
    db.exec('COMMIT');
   } catch(error) {db.exec('ROLLBACK');throw error;}
+ }
  }
  if(!get('account')) {
   const login=process.env.ADMIN_LOGIN;
