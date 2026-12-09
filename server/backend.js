@@ -7,6 +7,7 @@ import multer from 'multer';
 import helmet from 'helmet';
 import sharp from 'sharp';
 import { rateLimit } from 'express-rate-limit';
+import { updateApprovedPhotos } from './photo-update.mjs';
 
 export function backend(app, express) {
  const dir = path.resolve(process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || 'data');
@@ -22,6 +23,17 @@ export function backend(app, express) {
  const defaults=JSON.parse(readFileSync(new URL('./seed.json',import.meta.url),'utf8'));
  if(!get('content')) put('content',defaults);
  else {const c=get('content');c.brand={...defaults.brand,...c.brand};for(const lang of Object.keys(defaults.translations))c.translations[lang]={...defaults.translations[lang],...c.translations[lang]};put('content',c);}
+ if(!get('migration:approved-photos-v2')) {
+  const current=get('content');
+  const updated=updateApprovedPhotos(current);
+  db.exec('BEGIN IMMEDIATE');
+  try {
+   put('backup:before-approved-photos-v2',current);
+   put('content',updated);
+   put('migration:approved-photos-v2',true);
+   db.exec('COMMIT');
+  } catch(error) {db.exec('ROLLBACK');throw error;}
+ }
  if(!get('account')) {
   const login=process.env.ADMIN_LOGIN;
   const passwordHash=process.env.ADMIN_PASSWORD_HASH;

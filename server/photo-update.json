@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crimson-ruby-mini",
+    "oldImages": [
+      "/assets/aistudio/01-front-ai_d60dcb5e.png",
+      "/assets/aistudio/02-three-quarter_45aa0b53.png",
+      "/assets/aistudio/03-top-ai_de75536b.png"
+    ],
+    "images": [
+      "/assets/products-v2/red-front.png",
+      "/assets/products-v2/red-side.png"
+    ],
+    "imageAlts": {
+      "en": [
+        "Crimson Ruby Mini red beaded handbag front view",
+        "Crimson Ruby Mini red beaded handbag three-quarter angle"
+      ],
+      "uk": [
+        "Червона сумка Crimson Ruby Mini — фронтальний вигляд",
+        "Червона сумка Crimson Ruby Mini — ракурс три чверті"
+      ],
+      "es": [
+        "Bolso rojo Crimson Ruby Mini vista frontal",
+        "Bolso rojo Crimson Ruby Mini vista tres cuartos"
+      ],
+      "fr": [
+        "Sac rouge Crimson Ruby Mini vue de face",
+        "Sac rouge Crimson Ruby Mini vue trois-quarts"
+      ]
+    }
+  },
+  {
+    "id": "ivory-pearl-trapezoid",
+    "oldImages": [
+      "/assets/aistudio/01-front_82af9258.png",
+      "/assets/aistudio/02-three-quarter-ai_6df7dad2.png",
+      "/assets/aistudio/03-top-ai_381a92cb.png"
+    ],
+    "images": [
+      "/assets/products-v2/ivory-front.png"
+    ],
+    "imageAlts": {
+      "en": [
+        "Ivory Pearl Trapezoid mini pearl handbag front view"
+      ],
+      "uk": [
+        "Перлинна міні-сумка Ivory Pearl Trapezoid — фронтальний вигляд"
+      ],
+      "es": [
+        "Minibolso Ivory Pearl Trapezoid vista frontal"
+      ],
+      "fr": [
+        "Mini-sac Ivory Pearl Trapezoid vue de face"
+      ]
+    }
+  }
+]

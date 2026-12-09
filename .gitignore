@@ -9,3 +9,5 @@ coverage/
 .railway/
 /data/
 /test-results/
+
+/review/

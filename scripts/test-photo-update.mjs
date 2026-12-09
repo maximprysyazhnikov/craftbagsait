@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {updateApprovedPhotos} from '../server/photo-update.mjs';
+const seed=JSON.parse(fs.readFileSync('server/seed.json','utf8'));
+const updates=JSON.parse(fs.readFileSync('server/photo-update.json','utf8'));
+const old=structuredClone(seed);for(const u of updates)old.bags.find(b=>b.id===u.id).images=u.oldImages;
+old.bags[3].price=987;old.bags[3].translations.uk.description='Власний опис';
+const next=updateApprovedPhotos(old);assert.equal(next.bags[3].price,987);assert.equal(next.bags[3].translations.uk.description,'Власний опис');
+for(const u of updates)assert.deepEqual(next.bags.find(b=>b.id===u.id).images,u.images);
+assert.deepEqual(updateApprovedPhotos(next),next);
+const custom=structuredClone(old);custom.bags[3].images=['/uploads/custom.webp'];assert.deepEqual(updateApprovedPhotos(custom).bags[3],custom.bags[3]);
+for(const b of old.bags.filter(b=>!updates.some(u=>u.id===b.id)))assert.deepEqual(next.bags.find(n=>n.id===b.id),b);
+assert.deepEqual(old.bags[3].images,updates[0].oldImages);
+console.log('Approved photo migration: passed');
