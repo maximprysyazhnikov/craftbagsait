@@ -523,6 +523,11 @@
         "made-to-order": "Made to order",
         "sold": "Sold",
         "priceOnRequest": "Price on request"
+      },
+      "metaDescription": "PRYSIAZHNIKOVA unites architectural geometry, light-catching crystal facets, and the delicate lustre of pearls. Every piece is crafted by hand to order with meticulous attention to detail.",
+      "social": {
+        "telegram": "Telegram",
+        "instagram": "Instagram"
       }
     },
     "uk": {
@@ -630,6 +635,11 @@
         "made-to-order": "Під замовлення",
         "sold": "Продано",
         "priceOnRequest": "Ціна за запитом"
+      },
+      "metaDescription": "PRYSIAZHNIKOVA — це поєднання бездоганної геометрії, гри світла на гранях кришталю та делікатного блиску перлин. Кожен виріб створюється вручну під замовлення з увагою до найменшої деталі.",
+      "social": {
+        "telegram": "Telegram",
+        "instagram": "Instagram"
       }
     },
     "es": {
@@ -737,6 +747,11 @@
         "made-to-order": "Por encargo",
         "sold": "Vendido",
         "priceOnRequest": "Precio a consultar"
+      },
+      "metaDescription": "PRYSIAZHNIKOVA une geometría arquitectónica, facetas de cristal luminosas y el brillo delicado de las perlas. Cada pieza se elabora a mano bajo pedido cuidando cada detalle.",
+      "social": {
+        "telegram": "Telegram",
+        "instagram": "Instagram"
       }
     },
     "fr": {
@@ -844,6 +859,11 @@
         "made-to-order": "Sur commande",
         "sold": "Vendu",
         "priceOnRequest": "Prix sur demande"
+      },
+      "metaDescription": "PRYSIAZHNIKOVA réunit géométrie architecturale, éclats de cristal facetté et douceur nacrée des perles. Chaque création est façonnée à la main sur commande avec une précision absolue.",
+      "social": {
+        "telegram": "Telegram",
+        "instagram": "Instagram"
       }
     }
   }

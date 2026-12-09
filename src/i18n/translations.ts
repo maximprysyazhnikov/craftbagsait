@@ -2,6 +2,8 @@ export type Language = 'en' | 'uk' | 'es' | 'fr';
 
 export interface TranslationSchema {
   metaTitle: string;
+  metaDescription: string;
+  social: {telegram: string; instagram: string};
   nav: {
     collection: string;
     video: string;

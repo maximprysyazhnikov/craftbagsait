@@ -16,7 +16,7 @@ import { SectionArrow } from './components/SectionArrow';
 
 export default function App() {
   // Base language is English ('en'), followed by Ukrainian ('uk'), and ES/FR in the burger menu
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguage] = useState<Language>(()=>{const requested=new URLSearchParams(location.search).get('lang');return ['en','uk','es','fr'].includes(requested||'')?requested as Language:'en';});
   const [selectedCategory, setSelectedCategory] = useState<BagCategory>('all');
   const [activeBag, setActiveBag] = useState<BagProduct | null>(null);
   const heroVideoRef = useRef<HTMLVideoElement | null>(null);
@@ -26,9 +26,17 @@ export default function App() {
   const t = TRANSLATIONS[language];
 
   useEffect(() => {
+    if(location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, []);
+
+  useEffect(() => {
     document.documentElement.lang = language;
     document.title = t.metaTitle;
-  }, [language, t.metaTitle]);
+    const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);
+    document.querySelector('meta[name="description"]')?.setAttribute('content',t.metaDescription);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content',t.metaTitle);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content',t.metaDescription);
+  }, [language, t.metaTitle, t.metaDescription]);
 
   const categoryTabs: { id: BagCategory; label: string }[] = useMemo(
     () => [
@@ -209,7 +217,7 @@ export default function App() {
                   className="inline-flex items-center justify-center gap-2 border border-white/35 px-5 py-3.5 text-sm font-medium text-[#FAF9F6] hover:border-white hover:bg-white/5 transition-colors duration-150"
                 >
                   <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
-                  <span>Instagram</span>
+                  <span>{t.social.instagram}</span>
                 </a>
               </div>
 
@@ -370,7 +378,7 @@ export default function App() {
               className="inline-flex min-h-11 items-center justify-center gap-2 border border-[#DCD6CB] px-4 py-2 hover:border-[#141413] hover:text-[#141413] transition-colors whitespace-nowrap"
             >
               <Send aria-hidden="true" className="h-4 w-4 shrink-0" />
-              <span>Telegram</span>
+              <span>{t.social.telegram}</span>
             </a>
             <a
               href={BRAND_INFO.instagramUrl}
@@ -379,7 +387,7 @@ export default function App() {
               className="inline-flex min-h-11 items-center justify-center gap-2 border border-[#DCD6CB] px-4 py-2 hover:border-[#141413] hover:text-[#141413] transition-colors whitespace-nowrap"
             >
               <Instagram aria-hidden="true" className="h-4 w-4 shrink-0" />
-              <span>Instagram</span>
+              <span>{t.social.instagram}</span>
             </a>
           </div>
         </div>
